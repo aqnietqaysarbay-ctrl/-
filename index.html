@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expensio Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="profile">
+          <div class="avatar"></div>
+          <p class="user-name">Janice Chandler</p>
+        </div>
+        <nav class="nav-menu">
+          <a href="#" class="nav-item active">Home</a>
+          <a href="#" class="nav-item">Expenses</a>
+          <a href="#" class="nav-item">Trips</a>
+          <a href="#" class="nav-item">Approvals</a>
+          <a href="#" class="nav-item">Settings</a>
+          <a href="#" class="nav-item">Support</a>
+        </nav>
+        <div class="logo">EXPENSION</div>
+      </aside>
+
+      <main class="main-content">
+        <div class="inp">
+          <input class="subjectInput" type="text" placeholder="Subject" />
+          <input
+            class="employeeInput"
+            type="text"
+            name=""
+            id=""
+            placeholder="Employee"
+          />
+          <input
+            class="teamInput"
+            type="text"
+            name=""
+            id=""
+            placeholder="Team"
+          />
+          <input
+            class="amountInput"
+            type="text"
+            name=""
+            id=""
+            placeholder="Amount"
+          />
+          <button class="btnn">Add</button>
+        </div>
+        <header class="top-row">
+          <div class="card pending-tasks">
+            <h3 style="color: rgb(213, 213, 213)">Pending Tasks</h3>
+            <div class="table1">
+              <div class="linetop1">
+                <div class="line1">
+                  <p>Pending Approvals</p>
+                  <span class="out1">0</span>
+                </div>
+                <div class="line1">
+                  <p>New Trips Registered</p>
+                  <span class="out2">0</span>
+                </div>
+                <div class="line1">
+                  <p>Unreported Expenses</p>
+                  <span class="out3">0</span>
+                </div>
+                <div class="line1">
+                  <p>Upcoming Expenses</p>
+                  <span class="out4">0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="cardrecent-expenses">
+            <h3 style="color: rgb(213, 213, 213)">Recent Expenses</h3>
+            <div class="table">
+              <div class="linetop">
+                <p>Subject</p>
+                <p>Employee</p>
+                <p>Team</p>
+                <p>Amount</p>
+              </div>
+              <div class="line"></div>
+            </div>
+          </div>
+        </header>
+
+        <section class="quick-access card">
+          <h3 style="color: rgb(213, 213, 213)">Quick Access</h3>
+          <button class="btnnew">+ New expense</button>
+          <button class="btn">+ New expense</button>
+          <button class="btn">+ New expense</button>
+          <button class="btn">+ New expense</button>
+          <div class="action-buttons">
+            <button style="display: none" class="btn2">+</button>
+          </div>
+        </section>
+
+        <section class="charts-row">
+          <div class="cardchart-card">
+            <h3>Team Spending Trend</h3>
+            <div class="chart-placeholder"></div>
+          </div>
+          <div class="cardchart-card">
+            <h3>Day-to-Day Expenses</h3>
+            <div class="chart-placeholder"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
